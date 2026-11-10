@@ -1,0 +1,95 @@
+/* 1. CSS*/
+:root {
+    --mauve-dust: #CB96BA;
+    --bluebell-frost: #B0B3D6;
+    --venus-flower: #E0E4E7;
+    --green-beryl: #D0DDC4;
+    --duck-egg: #9BBCAC;
+    --forest-frolic: #77A39A;
+    --text-dark: #2C3E50;
+    --white: #FFFFFF;
+    --shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.08);
+    --shadow-hover: 0 8px 24px rgba(0, 0, 0, 0.15);
+    --transition-fast: all 0.3s ease;
+}
+
+/* 2. CSS RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--text-dark);
+    background-color: var(--venus-flower);
+    padding: 50px 20px;
+}
+
+/* 3. TYPOGRAPHY & HEADER */
+h1 {
+    text-align: center;
+    color: var(--forest-frolic);
+    margin-bottom: 40px;
+    font-size: 2.2rem;
+    letter-spacing: 1.5px;
+}
+
+h2 {
+    font-size: 1.4rem;
+    color: var(--forest-frolic);
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 2px dashed var(--duck-egg);
+}
+
+/* 4. CARD LAYOUT */
+.profile, .pendidikan, .hobi {
+    background-color: var(--white);
+    max-width: 600px;
+    margin: 0 auto 25px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: var(--shadow-soft);
+    transition: var(--transition-fast);
+}
+
+.profile:hover, .pendidikan:hover, .hobi:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-hover);
+}
+
+/* 5. COLOR ACCENTS */
+.profile {
+    border-left: 6px solid var(--mauve-dust);
+}
+
+.pendidikan {
+    border-left: 6px solid var(--bluebell-frost);
+}
+
+.hobi {
+    border-left: 6px solid var(--green-beryl);
+}
+
+/* 6. SPACING & DETAILS */
+.profile p {
+    font-size: 1.05rem;
+    line-height: 2;
+}
+
+ol, ul {
+    margin-left: 20px;
+}
+
+li {
+    margin-bottom: 10px;
+    font-size: 1.05rem;
+}
+
+li::marker {
+    color: var(--forest-frolic);
+    font-weight: bold;
+}
