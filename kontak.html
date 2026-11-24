@@ -24,93 +24,126 @@
    </header>
    <hr>
 
-   <main>
-      <h2>Formulir Pemesanan Jasa & Layanan Pelanggan</h2>
-      <p>Silahkan isi
-         formulir dibawah ini untuk mengajukan pemesanan paket jasa atau berkontribusi dengan
-         tim ahli kami. </p>
+   <main class="container">
+      <section class="section">
+         <h2 class="section-title">Formulir Pemesanan Jasa & Layanan Pelanggan</h2>
+         <p class="section-sebtitle">Silahkan isi formulir dibawah ini untuk mengajukan pemesanan paket jasa atau
+            berkontribusi dengan
+            tim ahli kami. </p>
 
-      <form action="#" ">
-            <!-- Grup 1: Data Diri Pelanggan -->
-             <fieldset>
-               <legend><b>1. Informasi Identitas Pemesanan</b></legend>
-               <br>
-               <label for=" nama_lengkap">Nama Lengkap/ Instansi:</label><br>
-         <input type="text" id="nama_lengkap" name="nama_lengkap" placeholder="Contoh : Rinda Nia Malika" size="40"
-            required>
-         <br><br>
+         <div class="contact-wrapper">
+            <div class="contact-form-card">
+               <form action="#" method="POST">
+                  <!-- Grup 1: Data Diri Pelanggan -->
+                  <fieldset class="form-fieldset">
+                     <legend><b>1. Informasi Identitas Pemesanan</b></legend>
 
-         <label for="email_pemesanan">Alamat Email Aktif:</label><br>
-         <input type="email" id="email_pemesanan" name="email_pemesanan" placeholder="nama@domain.com" size="40"
-            required>
-         <br><br>
+                     <div class="form-group">
+                        <label for=" nama_lengkap">Nama Lengkap/ Instansi:<span class="required">*</span></label>
+                        <input type="text" id="nama_lengkap" name="nama_lengkap" placeholder="Contoh : Rinda Nia Malika"
+                           size="40" required>
+                     </div>
 
-         <label for="no_whatsapp">No Whatsapp / HP :</label><br>
-         <input type="tel" id="no_whatsapp" name="no_whatsapp" placeholder="081234567890" size="40" required>
-         <br><br>
+                     <div class="form-group">
+                        <label for="email_pemesanan">Alamat Email Aktif:<span class="required">*</span></label>
+                        <input type="email" id="email_pemesanan" name="email_pemesanan" placeholder="nama@domain.com"
+                           size="40" required>
+                     </div>
 
-         <label>Tipe Kategori Klien:</label><br>
-         <input type="radio" id="kategori_personal" name="tipe_klien" value="Personal" checked>
+                     <div class="form-group">
+                        <label for="no_whatsapp">No Whatsapp / HP :<span class="required">*</span></label>
+                        <input type="tel" id="no_whatsapp" name="no_whatsapp" placeholder="081234567890" size="40"
+                           required>
+                     </div>
 
-         <label for="kategori_personal">Perorangan / UMKM</label>&nbsp;&nbsp;
-         <input type="radio" id="kategori_korporat" name="tipe_klien" value="korporat">
-         <label for="kategori_korporat">Perusahaan / Instansi Pemerintahan</label>
-         <br><br>
+                     <div class="form-group">
+                        <label>Tipe Kategori Klien:</label>
+                        <div class="radio-group">
+                           <label class="inline-label">
+                              <input type="radio" id="kategori_personal" name="tipe_klien" value="Personal"
+                                 checked>Perorangan / UMKM
+                           </label>
+                           <label class="inline-label"></label>
+                           <input type="radio" id="kategori_korporat" name="tipe_klien" value="korporat">Perusahaan /
+                           Instansi Pemerintahan
+                           </label>
+                        </div>
+                     </div>
+                  </fieldset>
 
-         </fieldset>
-         <!--Grup 2: Detail Pemesanan Pelayanan  -->
-         <fieldset>
-            <legend><b>2. Rincian Pemesanan Digital</b></legend>
-            <br>
-            <label for="pilihan_paket">Pilihan Paket Layanan (Lihat katalog di halaman Produk:)</label><br>
-            <select id="pilih paket" name="pilih_paket" required>
-               <option value="">-- Pilih Paket Jasa --</option>
-               <option value="Silver">Paket Silver Branding (Rp 1.500.00)</option>
-               <option value="Gold">Paket Gold Web Development (Rp 3.000.000)</option>
-               <option value="Platinum">Paket Platinum Full Digita; Transformation (Rp 5.000.000)</option>
-               <option value="Costum">Konsultasi Costum Project</option>
-            </select>
-            <br><br>
 
-            <label>Layanan Tambahan (Add-Ons):</label><br>
-            <input type="checkbox" id="addon_seo" name="addons[]" value="SEO  Optimalization">
-            <label for="addon_seo">Optimasi SEO On-Pagw (+ Rp 500.000)</label><br>
-            <input type="checkbox" id="addon_express" name="addons[]" value="Express Delivery">
-            <label for="addon_express">Pengerjaan Kilat 3 Hari (+ Rp 750.000)</label><br>
-            <input type="checkbox" id="addon_content" name="addons[]" value="Content Writing">
-            <label for="addon_content">Penulisan Konten Artikel & Copywriting (+ Rp 400.000)</label><br>
-            <br><br>
+                  <!--Grup 2: Detail Pemesanan Pelayanan  -->
+                  <fieldset class="form-fieldset">
+                     <legend><b>2. Rincian Pemesanan Digital</b></legend>
 
-            <label for="target_selesai">Estiminasi Target Selesai</label>
-            <input type="date" id="terget_selesai" name="target_selesai">
-            <br><br>
+                     <div class="form-group">
+                        <label for="pilihan_paket">Pilihan Paket Layanan (Lihat katalog di halaman Produk:) <span
+                              class="required">*</span></label>
+                        <select id="pilih paket" name="pilih_paket" required>
+                           <option value="">-- Pilih Paket Jasa --</option>
+                           <option value="Silver">Paket Silver Branding (Rp 1.500.00)</option>
+                           <option value="Gold">Paket Gold Web Development (Rp 3.000.000)</option>
+                           <option value="Platinum">Paket Platinum Full Digita; Transformation (Rp 5.000.000)</option>
+                           <option value="Costum">Konsultasi Costum Project</option>
+                        </select>
+                     </div>
 
-            <label for="detail_pesan">Deskripsi/ Catatan Khusus Proyek:</label>
-            <textarea name="detail_pesan" id="detail_pesan" rows="6" cols="50"
-               placeholder="Tuliskan gambaran singkat mengenai proyek yang Anda inginkan ....."></textarea>
-            <br><br>
+                     <div class="form-group">
+                        <label>Layanan Tambahan (Add-Ons):</label>
+                        <div class="checkbox-group">
+                           <label class="checkbox-item">
+                              <input type="checkbox" id="addon_seo" name="addons[]" value="SEO  Optimalization">Optimasi
+                              SEO On-Page (+ Rp 500.000)
+                           </label>
+                           <label class="checkbox-item">
+                              <input type="checkbox" id="addon_express" name="addons[]"
+                                 value="Express Delivery">Pengerjaan Kilat 3 Hari (+ Rp 750.000)
+                           </label>
+                           <label class="checkbox-item">
+                              <input type="checkbox" id="addon_content" name="addons[]"
+                                 value="Content Writing">Penulisan Konten Artikel & Copywriting (+ Rp 400.000)
+                           </label>
+                        </div>
+                     </div>
 
-            <!-- Tombol Aksi -->
-            <button type="submit"><b>Kirim Pemesanan Sekarang</b></button>
-            &nbsp;
-            <button type="reset">Bersihkan Formulir</button>
-         </fieldset>
-      </form>
+                     <div class="form-group">
+                        <label for="target_selesai">Estiminasi Target Selesai</label>
+                        <input type="date" id="target_selesai" name="target_selesai">
+                     </div>
 
-      <!-- Bagian Informasi ALamat & Peta Studio -->
-      <section>
-         <hr>
-         <h3>Kantor & Studio Operasional</h3>
-         <p><b>Poliban DigiCraft Studio Banjarmasin</b><br>
-            Gedung Laboratorium Bisnis Digital, Kampus Politeknik Negeri Banjarmasin<br>
-            Jl. Bridgen H. Hasan Basry, Kayu Tangi, Banjarmasin, Kalimantan Selatan<br>
-            Email: <i>info@digicraftstudio.ac.id</i> | Whatsapp: <i>0812-5555-8888</i></p>
+                     <div class="form-group">
+                        <label for="detail_pesan">Deskripsi/ Catatan Khusus Proyek:</label>
+                        <textarea name="detail_pesan" id="detail_pesan" rows="6" cols="50"
+                           placeholder="Tuliskan gambaran singkat mengenai proyek yang Anda inginkan ....."></textarea>
+                     </div>
+                  </fieldset>
 
-         <h4>Lokasi Studio di Google Maps:</h4>
-         <iframe
-            src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3983.708186052269!2d98.2731944!3d3.1713333!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zM8KwMTAnMTYuOCJOIDk4wrAxNicyMy41IkU!5e0!3m2!1sen!2sid!4v1791270602249!5m2!1sen!2sid"
-            width="100%" height="250" frameborder="0" style="border:0;" allowfullscreen="" loading="lazy"
-            referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                  <!-- Tombol Aksi -->
+                  <div class="form-action">
+                  <button type="submit" class="btn-primary">Kirim Pemesanan Sekarang</button>
+                  <button type="reset" class="btn-secondary">Bersihkan Formulir</button>
+                  </div>
+            </form>
+         </div>
+
+            <!-- Bagian Informasi ALamat & Peta Studio -->
+            <section>
+               <hr>
+               <h3>Kantor & Studio Operasional</h3>
+               <p><b>Poliban DigiCraft Studio Banjarmasin</b><br>
+                  Gedung Laboratorium Bisnis Digital, Kampus Politeknik Negeri Banjarmasin<br>
+                  Jl. Bridgen H. Hasan Basry, Kayu Tangi, Banjarmasin, Kalimantan Selatan<br>
+                  Email: <i>info@digicraftstudio.ac.id</i> | Whatsapp: <i>0812-5555-8888</i></p>
+
+               <h4>Lokasi Studio di Google Maps:</h4>
+               <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3983.708186052269!2d98.2731944!3d3.1713333!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zM8KwMTAnMTYuOCJOIDk4wrAxNicyMy41IkU!5e0!3m2!1sen!2sid!4v1791270602249!5m2!1sen!2sid"
+                  width="100%" height="250" frameborder="0" style="border:0;" allowfullscreen="" loading="lazy"
+                  referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </section>
+
+         </div>
+
       </section>
    </main>
    <footer>
